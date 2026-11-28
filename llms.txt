@@ -1,0 +1,40 @@
+# Esteban Cuevas
+
+> Senior software engineer and security researcher. Twenty years building for the web. Personal site with a long-running blog and open-source projects.
+
+## Projects
+
+- [Baluard](https://actitud.xyz/projects/baluard/): git-native, P2P password manager with padded-bucket encrypted storage
+- [The Construct CLI](https://actitud.xyz/projects/construct-cli/): single binary that boots isolated, agent-ready sandboxes
+- [Fuerte-WP](https://actitud.xyz/projects/fuerte-wp/): WordPress security and maintenance with supply-chain protection
+- [HyperPress](https://actitud.xyz/projects/hyperpress/): hypermedia stack for WordPress: Datastar, HTMX, Alpine.js
+- [lite-serve](https://actitud.xyz/projects/lite-serve/): Valet-style PHP development without Docker
+- [MCP CLI-Ent](https://actitud.xyz/projects/mcp-cli-ent/): call MCP tools on demand without loading definitions into context
+- [Pi Couch](https://actitud.xyz/projects/pi-couch/): phone client for pi coding agents over Tailscale
+- [pi-extensions](https://actitud.xyz/projects/pi-extensions/): twenty-one extensions for the pi coding agent
+- [Pylons](https://actitud.xyz/projects/pylons/): deterministic architecture records checked against the code
+- [QuotaGauge](https://actitud.xyz/projects/quotagauge/): AI coding-tool usage and limits in one tray panel
+
+## Writing
+
+101 posts since 2006, full archive at [the blog](https://actitud.xyz/blog/). Recent:
+
+- [Turns out I'm Not That Incompetent: Atlas & Validation of the Design](https://actitud.xyz/blog/2026/turns-out-im-not-that-incompetent-atlas-validation-of-the-design/): 2026
+- [In memoriam: Rocket](https://actitud.xyz/blog/2026/in-memoriam-rocket/): 2026
+- [In memoriam: Anakin](https://actitud.xyz/blog/2026/in-memoriam-anakin/): 2026
+- [Atlas: Accountable Agentic Engineering](https://actitud.xyz/blog/2026/atlas-accountable-agentic-engineering/): 2026
+- [In memoriam: Os](https://actitud.xyz/blog/2025/in-memoriam-os/): 2025
+- [Habilitando 5G, VoLTE y VoWIFI en un Google Pixel... en Chile](https://actitud.xyz/blog/2024/habilitando-5g-volte-y-vowifi-en-un-google-pixel-chile/): 2024, Spanish
+- [PSA: fortalece tu cuenta de Bitwarden](https://actitud.xyz/blog/2023/psa-fortalece-tu-cuenta-de-bitwarden/): 2023, Spanish
+- [PSA: Fortalece tu Bitwarden, parte II](https://actitud.xyz/blog/2023/psa-fortalece-tu-bitwarden-parte-ii/): 2023, Spanish
+- [YouTube ReVanced is in da house!](https://actitud.xyz/blog/2022/youtube-revanced-2022/): 2022
+- [WebTube, un YouTube Vanced más simple de instalar.](https://actitud.xyz/blog/2022/webtube-un-youtube-vanced-mas-simple-de-instalar/): 2022, Spanish
+- [In memoriam: Luke](https://actitud.xyz/blog/2022/in-memoriam-luke/): 2022
+- [Dev Enviroment: EEAAO](https://actitud.xyz/blog/2022/dev-enviroment-eeaao/): 2022
+
+Posts are English and Spanish.
+
+## Pages
+
+- [Privacy](https://actitud.xyz/privacy/): what the site collects
+- [Terms of Service](https://actitud.xyz/tos/): site terms
