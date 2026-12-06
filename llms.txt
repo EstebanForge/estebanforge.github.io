@@ -12,7 +12,7 @@
 - [MCP CLI-Ent](https://actitud.xyz/projects/mcp-cli-ent/): call MCP tools on demand without loading definitions into context
 - [Pi Couch](https://actitud.xyz/projects/pi-couch/): phone client for pi coding agents over Tailscale
 - [pi-extensions](https://actitud.xyz/projects/pi-extensions/): twenty-one extensions for the pi coding agent
-- [Pylons](https://actitud.xyz/projects/pylons/): deterministic architecture records checked against the code
+- [Pylos](https://actitud.xyz/projects/pylos/): deterministic architecture records checked against the code
 - [QuotaGauge](https://actitud.xyz/projects/quotagauge/): AI coding-tool usage and limits in one tray panel
 
 ## Writing
