@@ -31,18 +31,18 @@
                     <span class="pl-term-dot"></span><span class="pl-term-dot"></span><span class="pl-term-dot"></span>
                     <span class="pl-term-title">gate.log</span>
                 </div>
-                <pre class="pl-term-body"><code><span class="pl-t-prompt">$</span> pylos gate pre-commit --pylon .
+                <pre class="pl-term-body"><code><span class="pl-t-prompt">$</span> pylos gate pre-commit --pylos .
 wrote manifests/rules.json
 wrote manifests/packages.json
 <span class="pl-t-fault">FORCED [PYLON021] plans/proposals/feature-demo.md:1: plan missing required section "## Design"</span>
 <span class="pl-t-dim">  fix: Add ## Problem, ## Design, and ## Milestones.</span>
 <span class="pl-t-fault">FORCED [PYLON021] plans/proposals/feature-demo.md:1: plan missing required section "## Design"</span>
 <span class="pl-t-dim">  fix: Add ## Problem, ## Design, and ## Milestones.</span>
-<span class="pl-t-triage">pylon: gate findings on staged docs; fix before committing</span>
+<span class="pl-t-triage">pylos: gate findings on staged docs; fix before committing</span>
 <span class="pl-t-prompt">$</span> echo $?
 <span class="pl-t-fault">1</span>
 
-<span class="pl-t-prompt">$</span> pylos gate pre-commit --pylon .
+<span class="pl-t-prompt">$</span> pylos gate pre-commit --pylos .
 wrote manifests/rules.json
 wrote manifests/packages.json
 <span class="pl-t-prompt">$</span> echo $?
@@ -89,7 +89,7 @@ wrote manifests/packages.json
                 <div class="pl-status hot"><b>editing</b><span>Somebody is in there right now. Resolve before you type.</span></div>
             </div>
             <p>Contracts are typed, so promises about routes, commands, events, or schemas carry the same checkable form as symbols:</p>
-            <p class="pl-kinds"><em>file</em> · <em>glob</em> · <em>symbol</em> · <em>route</em> · <em>cli</em> · <em>event</em> · <em>schema</em> &nbsp;+ language extensions (go, rust, typescript, python, php) via <em>pylon-ext-*</em></p>
+            <p class="pl-kinds"><em>file</em> · <em>glob</em> · <em>symbol</em> · <em>route</em> · <em>cli</em> · <em>event</em> · <em>schema</em> &nbsp;+ language extensions (go, rust, typescript, python, php) via <em>pylos-ext-*</em></p>
         </section>
 
         <section class="pl-section">
