@@ -452,4 +452,5 @@ body.accent-pylos .pl-copy.copied { color: var(--pl-term-pass); border-color: va
 body.accent-pylos .pl-copy.copied .i-copy { display: none; }
 body.accent-pylos .pl-copy.copied .i-check { display: block; }
 
-.pl-hero-links { margin-top: 22px; }
+.pl-hero-links { margin-top: 26px; text-align: center; }
+.pl-hero-links .proj-btn { padding: 14px 40px; font-size: 16px; }
