@@ -451,3 +451,5 @@ body.accent-pylos .pl-copy .i-check { display: none; }
 body.accent-pylos .pl-copy.copied { color: var(--pl-term-pass); border-color: var(--pl-term-pass); }
 body.accent-pylos .pl-copy.copied .i-copy { display: none; }
 body.accent-pylos .pl-copy.copied .i-check { display: block; }
+
+.pl-hero-links { margin-top: 22px; }
