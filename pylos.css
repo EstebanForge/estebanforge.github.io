@@ -425,3 +425,29 @@ body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #
     .pl-term-body { padding: 18px 16px 20px; font-size: 11.5px; }
     .pl-term-title { padding-right: 0; }
 }
+
+/* Copy-to-clipboard on the install command boxes. */
+body.accent-pylos .pl-cmd { position: relative; padding-right: 56px; }
+body.accent-pylos .pl-copy {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--pl-hair);
+    border-radius: 8px;
+    background: var(--pl-card);
+    color: var(--pl-ink-3);
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+}
+body.accent-pylos .pl-copy:hover,
+body.accent-pylos .pl-copy:focus-visible { color: var(--proj-accent); border-color: var(--proj-accent); }
+body.accent-pylos .pl-copy:focus-visible { outline: 2px solid var(--proj-accent); outline-offset: 2px; }
+body.accent-pylos .pl-copy .i-check { display: none; }
+body.accent-pylos .pl-copy.copied { color: var(--pl-term-pass); border-color: var(--pl-term-pass); }
+body.accent-pylos .pl-copy.copied .i-copy { display: none; }
+body.accent-pylos .pl-copy.copied .i-check { display: block; }
