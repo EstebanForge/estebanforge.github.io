@@ -24,6 +24,34 @@
         </section>
 
         <section class="pl-section">
+            <h2>Watch the gate</h2>
+            <p class="pl-sub">Catch the lie at commit time. Verbatim output from pylos 1.2.0.</p>
+            <div class="pl-term" role="img" aria-label="Terminal session: the pylos gate blocks a commit over a missing plan section, then passes after the fix">
+                <div class="pl-term-bar">
+                    <span class="pl-term-dot"></span><span class="pl-term-dot"></span><span class="pl-term-dot"></span>
+                    <span class="pl-term-title">gate.log</span>
+                </div>
+                <pre class="pl-term-body"><code><span class="pl-t-prompt">$</span> pylos gate pre-commit --pylon .
+wrote manifests/rules.json
+wrote manifests/packages.json
+<span class="pl-t-fault">FORCED [PYLON021] plans/proposals/feature-demo.md:1: plan missing required section "## Design"</span>
+<span class="pl-t-dim">  fix: Add ## Problem, ## Design, and ## Milestones.</span>
+<span class="pl-t-fault">FORCED [PYLON021] plans/proposals/feature-demo.md:1: plan missing required section "## Design"</span>
+<span class="pl-t-dim">  fix: Add ## Problem, ## Design, and ## Milestones.</span>
+<span class="pl-t-triage">pylon: gate findings on staged docs; fix before committing</span>
+<span class="pl-t-prompt">$</span> echo $?
+<span class="pl-t-fault">1</span>
+
+<span class="pl-t-prompt">$</span> pylos gate pre-commit --pylon .
+wrote manifests/rules.json
+wrote manifests/packages.json
+<span class="pl-t-prompt">$</span> echo $?
+<span class="pl-t-pass">0</span></code></pre>
+            </div>
+            <p class="pl-term-note">No model in the loop. Same input, same verdict, offline and in CI.</p>
+        </section>
+
+        <section class="pl-section">
             <h2>Two halves</h2>
             <p class="pl-sub">That is the whole idea. Everything else is detail.</p>
             <div class="pl-halves">
