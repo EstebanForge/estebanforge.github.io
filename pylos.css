@@ -1,34 +1,38 @@
 /* Pylos bespoke home - manifesto layout.
-   Design language borrowed from the spock site's dark scheme: deep
-   teal-tinted ground instead of pure black, filled rounded cards,
-   one accent teal, and a verbatim terminal window as the centerpiece.
+   Palette, darkest to lightest: abyss, pine, sage, celadon, sea-mist.
    Scoped to the pylos page only; the shared project shell stays black. */
 
 body.accent-pylos {
-    --proj-accent: #38b2c4;
-    --pl-bg: #0a171b;
-    --pl-card: #0f2126;
-    --pl-card-2: #0d1e23;
-    --pl-ink: #e8f1f3;
-    --pl-ink-2: #a5bbc1;
-    --pl-ink-3: #6d878d;
-    --pl-hair: #1d3339;
-    --pl-term-bg: #0b2a33;
-    --pl-term-chrome: #08222a;
-    --pl-term-dot: #24505c;
-    --pl-term-ink: #e4f1f3;
-    --pl-term-dim: #86a9b0;
-    --pl-term-prompt: #7be0f0;
-    --pl-term-pass: #86e3ad;
-    --pl-term-fault: #ff9e8c;
-    --pl-term-triage: #f2c66d;
+    --abyss: #2d4243ff;
+    --pine: #264c33ff;
+    --sage: #5e9087ff;
+    --celadon: #9dcdc0ff;
+    --sea-mist: #b7d9c8ff;
+
+    --proj-accent: var(--sage);
+    --pl-bg: var(--abyss);
+    --pl-card: var(--pine);
+    --pl-card-2: #1e3d28;
+    --pl-ink: var(--sea-mist);
+    --pl-ink-2: var(--celadon);
+    --pl-ink-3: #8fb3aa;
+    --pl-hair: rgba(94, 144, 135, 0.30);
+    --pl-term-bg: #223738;
+    --pl-term-chrome: #1b2c2e;
+    --pl-term-dot: var(--sage);
+    --pl-term-ink: var(--sea-mist);
+    --pl-term-dim: var(--pl-ink-3);
+    --pl-term-prompt: var(--sage);
+    --pl-term-pass: #d2e9dd;
+    --pl-term-fault: var(--celadon);
+    --pl-term-triage: #7fb2a4;
     background: var(--pl-bg);
     color: var(--pl-ink);
 }
 
-body.accent-pylos ::selection { background: rgba(56, 178, 196, 0.35); }
+body.accent-pylos ::selection { background: rgba(94, 144, 135, 0.40); }
 
-/* page chrome recolored to the teal ground */
+/* page chrome recolored to the dark-teal ground */
 body.accent-pylos .proj-top,
 body.accent-pylos .proj-foot { border-color: var(--pl-hair); }
 body.accent-pylos .proj-home { color: var(--pl-ink-2); }
@@ -36,7 +40,7 @@ body.accent-pylos .proj-wordmark,
 body.accent-pylos .proj-foot { color: var(--pl-ink-3); }
 body.accent-pylos .proj-foot a { color: var(--pl-ink-2); }
 
-/* buttons: pill shape, teal primary */
+/* buttons: pill shape, sage primary */
 body.accent-pylos .proj-btn {
     border-radius: 999px;
     border-color: var(--pl-hair);
@@ -46,9 +50,9 @@ body.accent-pylos .proj-btn:hover { opacity: 1; border-color: var(--proj-accent)
 body.accent-pylos .proj-btn.primary {
     background: var(--proj-accent);
     border-color: var(--proj-accent);
-    color: #08222a;
+    color: #1b2c2e;
 }
-body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #6fd0de; color: #08222a; }
+body.accent-pylos .proj-btn.primary:hover { background: var(--sea-mist); border-color: var(--sea-mist); color: #1b2c2e; }
 
 .pl-hero {
     max-width: 880px;
@@ -95,13 +99,13 @@ body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #
     padding: 16px 20px;
     font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
     font-size: 14px;
-    color: var(--pl-term-ink);
+    color: var(--pl-ink);
     background: var(--pl-card-2);
 }
 
 .pl-cmd::before {
     content: "$";
-    color: var(--pl-term-prompt);
+    color: var(--proj-accent);
     font-weight: 700;
 }
 
@@ -115,7 +119,7 @@ body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #
     border: 1px solid var(--pl-hair);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 12px 40px rgba(3, 14, 18, 0.5);
+    box-shadow: 0 12px 36px rgba(10, 22, 20, 0.40);
 }
 
 .pl-term-bar {
@@ -263,7 +267,7 @@ body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #
     height: 26px;
     border-radius: 50%;
     background: var(--proj-accent);
-    color: #08222a;
+    color: #1b2c2e;
     font-family: ui-monospace, Menlo, monospace;
     font-size: 13px;
     font-weight: 700;
@@ -301,6 +305,7 @@ body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #
 
 .pl-fail {
     border: 1px solid var(--pl-hair);
+    border-left: 3px solid var(--sage);
     background: var(--pl-card);
     border-radius: 10px;
     padding: 22px;
@@ -309,7 +314,7 @@ body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #
 .pl-fail h3 {
     font-size: 16px;
     font-weight: 700;
-    color: var(--pl-term-fault);
+    color: var(--celadon);
     margin: 0 0 8px;
 }
 
@@ -344,7 +349,7 @@ body.accent-pylos .proj-btn.primary:hover { background: #6fd0de; border-color: #
 
 .pl-status.ok b   { color: var(--pl-term-pass); }
 .pl-status.warn b { color: var(--pl-term-triage); }
-.pl-status.hot b  { color: var(--pl-term-fault); }
+.pl-status.hot b  { color: var(--celadon); }
 
 .pl-status span {
     font-size: 14px;
