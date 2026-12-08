@@ -1,38 +1,38 @@
 /* Pylos bespoke home - manifesto layout.
-   Palette, darkest to lightest: abyss, pine, sage, celadon, sea-mist.
+   Palette, darkest to lightest: fir, moss, fern, lichen, chamomile.
    Scoped to the pylos page only; the shared project shell stays black. */
 
 body.accent-pylos {
-    --abyss: #2d4243ff;
-    --pine: #264c33ff;
-    --sage: #5e9087ff;
-    --celadon: #9dcdc0ff;
-    --sea-mist: #b7d9c8ff;
+    --fir: #0f2a1dff;
+    --moss: #375534ff;
+    --fern: #6b9071ff;
+    --lichen: #aec3b0ff;
+    --chamomile: #e3eed4ff;
 
-    --proj-accent: var(--sage);
-    --pl-bg: var(--abyss);
-    --pl-card: var(--pine);
-    --pl-card-2: #1e3d28;
-    --pl-ink: var(--sea-mist);
-    --pl-ink-2: var(--celadon);
-    --pl-ink-3: #8fb3aa;
-    --pl-hair: rgba(94, 144, 135, 0.30);
-    --pl-term-bg: #223738;
-    --pl-term-chrome: #1b2c2e;
-    --pl-term-dot: var(--sage);
-    --pl-term-ink: var(--sea-mist);
+    --proj-accent: var(--fern);
+    --pl-bg: var(--fir);
+    --pl-card: var(--moss);
+    --pl-card-2: #2a4227;
+    --pl-ink: var(--chamomile);
+    --pl-ink-2: var(--lichen);
+    --pl-ink-3: #8aa88f;
+    --pl-hair: rgba(107, 144, 113, 0.30);
+    --pl-term-bg: #0b2117;
+    --pl-term-chrome: #081a11;
+    --pl-term-dot: var(--fern);
+    --pl-term-ink: var(--chamomile);
     --pl-term-dim: var(--pl-ink-3);
-    --pl-term-prompt: var(--sage);
-    --pl-term-pass: #d2e9dd;
-    --pl-term-fault: var(--celadon);
-    --pl-term-triage: #7fb2a4;
+    --pl-term-prompt: var(--fern);
+    --pl-term-pass: #eef5df;
+    --pl-term-fault: var(--lichen);
+    --pl-term-triage: #98b59b;
     background: var(--pl-bg);
     color: var(--pl-ink);
 }
 
-body.accent-pylos ::selection { background: rgba(94, 144, 135, 0.40); }
+body.accent-pylos ::selection { background: rgba(107, 144, 113, 0.40); }
 
-/* page chrome recolored to the dark-teal ground */
+/* page chrome recolored to the fir ground */
 body.accent-pylos .proj-top,
 body.accent-pylos .proj-foot { border-color: var(--pl-hair); }
 body.accent-pylos .proj-home { color: var(--pl-ink-2); }
@@ -40,7 +40,7 @@ body.accent-pylos .proj-wordmark,
 body.accent-pylos .proj-foot { color: var(--pl-ink-3); }
 body.accent-pylos .proj-foot a { color: var(--pl-ink-2); }
 
-/* buttons: pill shape, sage primary */
+/* buttons: pill shape, fern primary */
 body.accent-pylos .proj-btn {
     border-radius: 999px;
     border-color: var(--pl-hair);
@@ -50,9 +50,9 @@ body.accent-pylos .proj-btn:hover { opacity: 1; border-color: var(--proj-accent)
 body.accent-pylos .proj-btn.primary {
     background: var(--proj-accent);
     border-color: var(--proj-accent);
-    color: #1b2c2e;
+    color: #081a11;
 }
-body.accent-pylos .proj-btn.primary:hover { background: var(--sea-mist); border-color: var(--sea-mist); color: #1b2c2e; }
+body.accent-pylos .proj-btn.primary:hover { background: var(--chamomile); border-color: var(--chamomile); color: #081a11; }
 
 .pl-hero {
     max-width: 880px;
@@ -119,7 +119,7 @@ body.accent-pylos .proj-btn.primary:hover { background: var(--sea-mist); border-
     border: 1px solid var(--pl-hair);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 12px 36px rgba(10, 22, 20, 0.40);
+    box-shadow: 0 12px 36px rgba(4, 12, 8, 0.40);
 }
 
 .pl-term-bar {
@@ -267,7 +267,7 @@ body.accent-pylos .proj-btn.primary:hover { background: var(--sea-mist); border-
     height: 26px;
     border-radius: 50%;
     background: var(--proj-accent);
-    color: #1b2c2e;
+    color: #081a11;
     font-family: ui-monospace, Menlo, monospace;
     font-size: 13px;
     font-weight: 700;
@@ -305,7 +305,7 @@ body.accent-pylos .proj-btn.primary:hover { background: var(--sea-mist); border-
 
 .pl-fail {
     border: 1px solid var(--pl-hair);
-    border-left: 3px solid var(--sage);
+    border-left: 3px solid var(--fern);
     background: var(--pl-card);
     border-radius: 10px;
     padding: 22px;
@@ -314,7 +314,7 @@ body.accent-pylos .proj-btn.primary:hover { background: var(--sea-mist); border-
 .pl-fail h3 {
     font-size: 16px;
     font-weight: 700;
-    color: var(--celadon);
+    color: var(--lichen);
     margin: 0 0 8px;
 }
 
@@ -349,7 +349,7 @@ body.accent-pylos .proj-btn.primary:hover { background: var(--sea-mist); border-
 
 .pl-status.ok b   { color: var(--pl-term-pass); }
 .pl-status.warn b { color: var(--pl-term-triage); }
-.pl-status.hot b  { color: var(--celadon); }
+.pl-status.hot b  { color: var(--lichen); }
 
 .pl-status span {
     font-size: 14px;
