@@ -49,8 +49,9 @@
     </main>
 
     <footer class="proj-foot">
-        <span>&copy; 1999&ndash;2026 Esteban Cuevas</span>
+        <span>&copy; 1999&ndash;<span id="copyright-year">2026</span> Esteban Cuevas</span>
         <a href="/">actitud.xyz</a>
     </footer>
+    <script>document.getElementById("copyright-year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

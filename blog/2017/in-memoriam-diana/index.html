@@ -87,7 +87,8 @@ Bien viaje.</p>
 </div>
 
     <footer class="site-footer">
-        <p>© 1999–2026 Esteban Cuevas · Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+        <p>© 1999–<span id="copyright-year">2026</span> Esteban Cuevas · Content licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
     </footer>
+    <script>document.getElementById("copyright-year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
