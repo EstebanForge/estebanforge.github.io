@@ -146,8 +146,10 @@ a:hover {
   align-items: stretch;
 }
 
-.split .card {
-  margin: 0;
+.split .about-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .card {
@@ -156,18 +158,10 @@ a:hover {
   padding: 32px;
 }
 
-.card .card-label {
+.card h2,
+.about-copy h2,
+#contact h2 {
   margin: 0 0 12px;
-  font-family: var(--font-display);
-  font-size: 13px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--accent);
-}
-
-.card h2 {
-  margin: 0;
   font-size: clamp(24px, 3.2vw, 36px);
   font-weight: 700;
 }
