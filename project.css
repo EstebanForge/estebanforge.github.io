@@ -38,6 +38,7 @@
 .accent-fuerte     { --proj-accent: #f87171; }
 .accent-quotagauge { --proj-accent: #818cf8; }
 .accent-piroam     { --proj-accent: #edbb57; }
+.accent-piroamplugins { --proj-accent: #2dd4bf; }
 
 * {
     margin: 0;
