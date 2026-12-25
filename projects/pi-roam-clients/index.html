@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pi Roam clients — Esteban Cuevas</title>
+    <meta name="description" content="Desktop and Android apps for Pi Roam with an embedded Tailscale node: reach your Pi directly over your tailnet, no VPN app and no relay.">
+    <link rel="stylesheet" href="/project.css">
+    <link rel="icon" href="/images/favicon.png">
+</head>
+<body class="proj accent-piroam">
+    <header class="proj-top">
+        <a class="proj-home" href="/projects/">&larr; Projects</a>
+        <span class="proj-wordmark">EstebanForge</span>
+    </header>
+
+    <main class="proj-main">
+        <p class="proj-kind">Apps · Tauri · Android · Tailscale</p>
+        <h1 class="proj-name">Pi Roam clients</h1>
+        <p class="proj-tagline">Your Pi, directly over your tailnet.</p>
+
+        <div class="proj-body">
+            <p>Pi Roam clients are two small apps, one for the desktop and one for Android, that open your Pi Roam server over your Tailscale network. Both embed their own Tailscale node, so the machine does not need the Tailscale VPN app, and both dial your Pi directly over the tailnet, fronted by <code>tailscale serve</code>. All UI and logic stay in Pi Roam on the server; the apps are thin webviews.</p>
+<p>They exist because the official Pi Roam desktop apps use Radius for remote access, and Radius is encrypted in transit only, not end to end. TLS terminates at Radius servers on both sides, and the relay reads and forwards your Pi Roam page, requests and session content in plaintext inside those TLS connections. These clients skip that intermediary: traffic travels in a WireGuard tunnel straight from your device to your Pi, so no relay can read it.</p>
+<h2 id="pi-roam-desktop">Pi Roam Desktop</h2>
+<p>A Tauri app for macOS, Linux and Windows. The setup screen asks for the Tailscale address of the machine running Pi Roam and the <code>tailscale serve</code> port (48444 by default), joins your tailnet as its own device after one browser approval, and keeps a stable loopback origin so sign-in survives restarts. External links open in your system browser, and a Pi Roam sign-in link signs the app in. macOS builds are signed and notarized.</p>
+<h2 id="pi-roam-android">Pi Roam Android</h2>
+<p>A thin WebView APK for Android. It runs the same embedded tailnet node in-process with a loopback reverse proxy, opens Pi Roam sign-in links inside the app, and keeps the tunnel alive in the background with a foreground service. Install it from the releases page and sideload, or use Obtainium for updates.</p>
+
+
+            <ul class="proj-features">
+                
+                <li>Embedded Tailscale node (tsnet) on both apps: no Tailscale VPN app needed on the computer or the phone</li>
+                
+                <li>Traffic rides a WireGuard tunnel directly between your device and your Pi; no relay server sits in the middle</li>
+                
+                <li>Pi Roam Desktop: Tauri app for macOS, Linux and Windows with a setup wizard, tunnel status and sign-in link paste</li>
+                
+                <li>Pi Roam Android: a thin WebView APK with the same embedded node and loopback proxy, plus a foreground service for the tunnel</li>
+                
+                <li>Thin shells: all UI and logic stay in Pi Roam on your server</li>
+                
+            </ul>
+
+            <div class="proj-links">
+                
+                
+                <a class="proj-btn primary" href="https://github.com/EstebanForge/pi-roam-desktop">Pi Roam Desktop</a>
+                
+                <a class="proj-btn" href="https://github.com/EstebanForge/pi-roam-android">Pi Roam Android</a>
+                
+                
+            </div>
+        </div>
+    </main>
+
+    <footer class="proj-foot">
+        <span>&copy; 1999&ndash;<span id="copyright-year">2026</span> Esteban Cuevas</span>
+        <a href="/">actitud.xyz</a>
+    </footer>
+    <script>document.getElementById("copyright-year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
