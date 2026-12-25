@@ -39,6 +39,7 @@
 .accent-quotagauge { --proj-accent: #818cf8; }
 .accent-piroam     { --proj-accent: #edbb57; }
 .accent-piroamplugins { --proj-accent: #2dd4bf; }
+.accent-capataz   { --proj-accent: #e07a5f; }
 
 * {
     margin: 0;

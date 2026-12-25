@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#0d0d0d"/>
+  <rect x="0" y="0" width="960" height="4" fill="#e07a5f" opacity="0.9"/>
+  <rect x="60" y="140" width="14" height="260" rx="7" fill="#e07a5f" fill-opacity="0.5"/>
+  <rect x="100" y="140" width="120" height="120" rx="20" fill="none" stroke="#e07a5f" stroke-opacity="0.7" stroke-width="4"/>
+  <rect x="100" y="280" width="120" height="120" rx="20" fill="none" stroke="#e5e5e5" stroke-opacity="0.3" stroke-width="4"/>
+  <text x="470" y="330" font-family="system-ui, sans-serif" font-size="200" font-weight="800" fill="#e07a5f" fill-opacity="0.14" letter-spacing="-8">CA</text>
+  <text x="270" y="300" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#ffffff" letter-spacing="-1">Capataz</text>
+  <text x="272" y="348" font-family="system-ui, sans-serif" font-size="20" font-weight="600" fill="#e5e5e5" letter-spacing="4">ESTEBANFORGE</text>
+  <rect x="0" y="536" width="960" height="4" fill="#e07a5f" opacity="0.9"/>
+</svg>
