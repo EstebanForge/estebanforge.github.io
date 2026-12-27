@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pi Roam clients — Esteban Cuevas</title>
-    <meta name="description" content="Desktop and Android apps for Pi Roam with an embedded Tailscale node: reach your Pi directly over your tailnet, no VPN app and no relay.">
+    <meta name="description" content="Desktop and mobile apps for Pi Roam (macOS, Linux, Windows, Android, iOS) with an embedded Tailscale node: reach your Pi directly over your tailnet, no VPN app and no relay.">
     <link rel="stylesheet" href="/project.css">
     <link rel="icon" href="/images/favicon.png">
 </head>
@@ -15,28 +15,28 @@
     </header>
 
     <main class="proj-main">
-        <p class="proj-kind">Apps · Tauri · Android · Tailscale</p>
+        <p class="proj-kind">Apps · Tauri · Android · iOS · Tailscale</p>
         <h1 class="proj-name">Pi Roam clients</h1>
         <p class="proj-tagline">Your Pi, directly over your tailnet.</p>
 
         <div class="proj-body">
-            <p>Pi Roam clients are two small apps, one for the desktop and one for Android, that open your Pi Roam server over your Tailscale network. Both embed their own Tailscale node, so the machine does not need the Tailscale VPN app, and both dial your Pi directly over the tailnet, fronted by <code>tailscale serve</code>. All UI and logic stay in Pi Roam on the server; the apps are thin webviews.</p>
+            <p>Pi Roam clients are the desktop and mobile apps that open your Pi Roam server over your Tailscale network: Pi Roam Desktop for macOS, Linux and Windows, and Pi Roam Mobile for Android and iOS. They embed their own Tailscale node, so the machine does not need the Tailscale VPN app, and they dial your Pi directly over the tailnet, fronted by <code>tailscale serve</code>. All UI and logic stay in Pi Roam on the server; the apps are thin webviews.</p>
 <p>They exist because the official Pi Roam desktop apps use Radius for remote access, and Radius is encrypted in transit only, not end to end. TLS terminates at Radius servers on both sides, and the relay reads and forwards your Pi Roam page, requests and session content in plaintext inside those TLS connections. These clients skip that intermediary: traffic travels in a WireGuard tunnel straight from your device to your Pi, so no relay can read it.</p>
 <h2 id="pi-roam-desktop">Pi Roam Desktop</h2>
 <p>A Tauri app for macOS, Linux and Windows. The setup screen asks for the Tailscale address of the machine running Pi Roam and the <code>tailscale serve</code> port (48444 by default), joins your tailnet as its own device after one browser approval, and keeps a stable loopback origin so sign-in survives restarts. External links open in your system browser, and a Pi Roam sign-in link signs the app in. macOS builds are signed and notarized.</p>
-<h2 id="pi-roam-android">Pi Roam Android</h2>
-<p>A thin WebView APK for Android. It runs the same embedded tailnet node in-process with a loopback reverse proxy, opens Pi Roam sign-in links inside the app, and keeps the tunnel alive in the background with a foreground service. Install it from the releases page and sideload, or use Obtainium for updates.</p>
+<h2 id="pi-roam-mobile-android-and-ios">Pi Roam Mobile (Android and iOS)</h2>
+<p>One repository, two apps with the same embedded tsnet node and loopback reverse proxy. Pi Roam Android is a thin WebView APK that opens Pi Roam sign-in links inside the app and keeps the tunnel alive in the background with a foreground service. Pi Roam iOS is a SwiftUI and WKWebView app that builds on Linux with xtool, with the same origin jail, link handling and sign-in flow; iOS pauses the tunnel while the app is suspended and reconnects on return. Android installs from the releases page and sideloads, or updates through Obtainium.</p>
 
 
             <ul class="proj-features">
                 
-                <li>Embedded Tailscale node (tsnet) on both apps: no Tailscale VPN app needed on the computer or the phone</li>
+                <li>Embedded Tailscale node (tsnet) on every app: no Tailscale VPN app needed on the computer or the phone</li>
                 
                 <li>Traffic rides a WireGuard tunnel directly between your device and your Pi; no relay server sits in the middle</li>
                 
                 <li>Pi Roam Desktop: Tauri app for macOS, Linux and Windows with a setup wizard, tunnel status and sign-in link paste</li>
                 
-                <li>Pi Roam Android: a thin WebView APK with the same embedded node and loopback proxy, plus a foreground service for the tunnel</li>
+                <li>Pi Roam Mobile: Android WebView APK and iOS SwiftUI app, both with the same embedded node and loopback proxy</li>
                 
                 <li>Thin shells: all UI and logic stay in Pi Roam on your server</li>
                 
@@ -47,7 +47,7 @@
                 
                 <a class="proj-btn primary" href="https://github.com/EstebanForge/pi-roam-desktop">Pi Roam Desktop</a>
                 
-                <a class="proj-btn" href="https://github.com/EstebanForge/pi-roam-mobile">Pi Roam Android</a>
+                <a class="proj-btn" href="https://github.com/EstebanForge/pi-roam-mobile">Pi Roam Mobile</a>
                 
                 
             </div>
