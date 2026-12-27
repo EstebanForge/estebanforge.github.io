@@ -25,7 +25,7 @@
 <h2 id="pi-roam-desktop">Pi Roam Desktop</h2>
 <p>A Tauri app for macOS, Linux and Windows. The setup screen asks for the Tailscale address of the machine running Pi Roam and the <code>tailscale serve</code> port (48444 by default), joins your tailnet as its own device after one browser approval, and keeps a stable loopback origin so sign-in survives restarts. External links open in your system browser, and a Pi Roam sign-in link signs the app in. macOS builds are signed and notarized.</p>
 <h2 id="pi-roam-mobile-android-and-ios">Pi Roam Mobile (Android and iOS)</h2>
-<p>One repository, two apps with the same embedded tsnet node and loopback reverse proxy. Pi Roam Android is a thin WebView APK that opens Pi Roam sign-in links inside the app and keeps the tunnel alive in the background with a foreground service. Pi Roam iOS is a SwiftUI and WKWebView app that builds on Linux with xtool, with the same origin jail, link handling and sign-in flow; iOS pauses the tunnel while the app is suspended and reconnects on return. Android installs from the releases page and sideloads, or updates through Obtainium.</p>
+<p>Two apps with the same embedded tsnet node and loopback reverse proxy, kept in the same repository as the desktop app. Pi Roam Android is a thin WebView APK that opens Pi Roam sign-in links inside the app and keeps the tunnel alive in the background with a foreground service. Pi Roam iOS is a SwiftUI and WKWebView app that builds on Linux with xtool, with the same origin jail, link handling and sign-in flow; iOS pauses the tunnel while the app is suspended and reconnects on return. Android APKs are sideloaded, or updated through Obtainium; releases up to 0.2.3 are on the <a class="external" rel="noopener external" target="_blank" href="https://github.com/EstebanForge/pi-roam-mobile/releases">archived mobile repository</a>.</p>
 
 
             <ul class="proj-features">
@@ -45,9 +45,7 @@
             <div class="proj-links">
                 
                 
-                <a class="proj-btn primary" href="https://github.com/EstebanForge/pi-roam-desktop">Pi Roam Desktop</a>
-                
-                <a class="proj-btn" href="https://github.com/EstebanForge/pi-roam-mobile">Pi Roam Mobile</a>
+                <a class="proj-btn primary" href="https://github.com/EstebanForge/pi-roam-clients">Pi Roam Clients</a>
                 
                 
             </div>
