@@ -179,6 +179,21 @@ body.accent-pylos .proj-btn.primary:hover { background: var(--cyan-soft); border
 .pl-term-body .pl-t-triage { color: var(--pl-term-triage); }
 .pl-term-body .pl-t-pass { color: var(--pl-term-pass); font-weight: 700; }
 
+.pl-shot {
+    margin: 0;
+    background: var(--pl-term-bg);
+    border: 1px solid var(--pl-hair);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+}
+
+.pl-shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
 .pl-term-note {
     max-width: 880px;
     margin: 14px auto 0;
