@@ -143,6 +143,15 @@ body {
     border-bottom: 1px solid var(--proj-accent);
 }
 
+.proj-body img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 32px 0;
+    border-radius: 10px;
+    border: 1px solid var(--hairline);
+}
+
 /* feature list */
 .proj-features {
     list-style: none;
